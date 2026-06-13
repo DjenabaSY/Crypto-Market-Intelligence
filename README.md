@@ -157,7 +157,7 @@ Trading decision support:
 
 ### Performance & Analysis
 
-![Performance & Analysis](screenshots/Performance & Analysis.png)
+![Performance & Analysis](screenshots/Performance_Analysis.png)
 
 ### Evolution
 
